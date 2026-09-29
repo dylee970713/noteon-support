@@ -2,7 +2,7 @@
 
 Public support and privacy pages for NoteOn, operated by Dongyeon Lee.
 
-- Contact: grefew@gmail.com
+- Contact: customerservice@noteon.app
 - Static HTML and CSS; no dependencies, analytics scripts, forms, or application backend.
 - Publish the repository root through GitHub Pages.
 - The app source is kept in the separate NoteOn repository.
